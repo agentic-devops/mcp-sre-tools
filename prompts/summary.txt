@@ -1,0 +1,7 @@
+Summarize cluster state.
+
+Include:
+- Critical issues
+- Severity
+- Root cause hypotheses
+- Suggested remediation

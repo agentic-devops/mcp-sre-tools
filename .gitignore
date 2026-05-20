@@ -1,0 +1,46 @@
+# Environment and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Dependencies
+node_modules/
+
+# Logs - keep directory, ignore contents
+logs/*
+!logs/.gitkeep
+*.log
+npm-debug.log*
+
+# Data and cache - keep directory, ignore contents
+data/*
+!data/.gitkeep
+chromadb/
+.chroma/
+*.db
+*.sqlite
+
+# Kubeconfig files
+kubeconfig*
+*.kubeconfig
+config/clusters/*.kubeconfig
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+
+# Demo/summary files (not needed in repo)
+DEMO-RESULTS.md
+PROJECT-SUMMARY.txt
+QUICK-START.md

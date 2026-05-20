@@ -1,0 +1,41 @@
+{
+  "name": "openshift-mcp-sre-tools",
+  "version": "1.0.0",
+  "description": "Enterprise-grade AI-powered OpenShift SRE diagnostic tools using Model Context Protocol (MCP)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/test-client.js",
+    "test:connection": "node src/test-client.js",
+    "bootstrap": "bash scripts/bootstrap-enterprise.sh"
+  },
+  "keywords": [
+    "openshift",
+    "kubernetes",
+    "mcp",
+    "ai",
+    "sre",
+    "devops",
+    "aro",
+    "rosa"
+  ],
+  "author": "Enterprise SRE Team",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@kubernetes/client-node": "^0.21.0",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "winston": "^3.13.0",
+    "chromadb": "^1.8.1",
+    "openai": "^4.52.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

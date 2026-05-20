@@ -1,0 +1,38 @@
+{
+  "clusters": [
+    {
+      "name": "my-aro-cluster",
+      "type": "ARO",
+      "platform": "Azure Red Hat OpenShift",
+      "apiUrl": "${ARO_API_URL}",
+      "auth": {
+        "type": "basic",
+        "username": "${ARO_USERNAME}",
+        "password": "${ARO_PASSWORD}"
+      },
+      "enabled": true,
+      "readOnly": true,
+      "description": "ARO cluster on Azure"
+    },
+    {
+      "name": "my-rosa-hcp-cluster",
+      "type": "ROSA-HCP",
+      "platform": "Red Hat OpenShift Service on AWS - Hosted Control Plane",
+      "apiUrl": "${HCP_API_URL}",
+      "auth": {
+        "type": "basic",
+        "username": "${HCP_USERNAME}",
+        "password": "${HCP_PASSWORD}"
+      },
+      "enabled": true,
+      "readOnly": true,
+      "description": "ROSA HCP cluster on AWS"
+    }
+  ],
+  "defaultCluster": "my-rosa-hcp-cluster",
+  "globalSettings": {
+    "timeout": 30000,
+    "retries": 3,
+    "tlsVerify": false
+  }
+}
